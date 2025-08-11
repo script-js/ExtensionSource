@@ -1,0 +1,32 @@
+Manifest-Version: 1.0
+
+Name: blockpage.html
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: l6bJrzU/OEpJZyMNiYQcKjtt4MM=
+SHA256-Digest: mS47EQX9n2AbG3KbW46AqnpTjM7w1zr9WyY+jOL0glE=
+
+Name: icon.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 8hEJiLS7HUVnlAj9lKn+tIM65w8=
+SHA256-Digest: 12e1SKO8nf/tihJzV/t0WIBdA8YnqiyZ+Jc8K3Ft7DI=
+
+Name: manifest.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 7EOV2332w5fbjEBWRzB7oHA48kY=
+SHA256-Digest: cY7ep4oMqro/otlwO9XWqaoPX16uUdmVUiM3fG5kSR4=
+
+Name: redir.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: GM1fpwwXAcF4eetWMjW+d3Yt3TI=
+SHA256-Digest: n7BxGb6HwzhBeMLHlmaW+PlXf57I1Pve+4EA1ue3Pnw=
+
+Name: META-INF/cose.manifest
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 8Ma4Fsdz1XaGyxgpT2KL6aebjv8=
+SHA256-Digest: ivdzrbxX8kqLexB8y2Z/klNErXb3mzQsepGswMHg+68=
+
+Name: META-INF/cose.sig
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 9nNwf7+8OOYyUC3o1WnP7TE2mts=
+SHA256-Digest: k1NZlfPcQpr/6j/nNOwZLs5TM29/rjJCc9B59IUt+pY=
+

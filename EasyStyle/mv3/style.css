@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap');
+
+* {font-family: "Fustat", sans-serif;color:white}
+body {background:#212121;text-align:center}
+input,button,textarea {border: 2px solid #027afa;border-radius:3px;background:#3b3b3b;}
+button {cursor:pointer;margin:auto;}
+body,html {width:100%;height:100%;}
