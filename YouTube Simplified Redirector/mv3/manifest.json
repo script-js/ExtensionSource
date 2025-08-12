@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Simplified Redirector",
-  "version": "3.2",
+  "version": "3.3",
   "description": "Redirects YouTube watch pages to YouTube Simplified",
   "icons": {
     "48": "icon.png"
